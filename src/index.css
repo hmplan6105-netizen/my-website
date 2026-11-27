@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================================================
+   OAK & CRUMB · 全局样式
+   设计原则：深森林绿 + 奶油白 + 燕麦色 + 焦糖棕/巧克力棕 + 少量金色；
+   大图片、大留白、衬线标题 + 现代正文；克制的过渡与滚动动画。
+   ============================================================================= */
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif font-normal;
+    letter-spacing: -0.01em;
+  }
+
+  /* 尊重用户的减少动效偏好 */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  ::selection {
+    background-color: theme('colors.gold');
+    color: theme('colors.forest.900');
+  }
+}
+
+@layer components {
+  /* ---------- 布局 ---------- */
+  .container-x {
+    @apply mx-auto w-full max-w-8xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .section {
+    @apply py-20 sm:py-24 lg:py-32;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-forest-900/10;
+  }
+
+  .hairline-light {
+    @apply h-px w-full bg-cream/15;
+  }
+
+  /* ---------- 排版 ---------- */
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-label text-caramelDark;
+  }
+
+  .eyebrow-light {
+    @apply text-[11px] font-medium uppercase tracking-label text-goldSoft;
+  }
+
+  .display-1 {
+    @apply font-serif text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.04];
+  }
+
+  .display-2 {
+    @apply font-serif text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.12];
+  }
+
+  .display-3 {
+    @apply font-serif text-[clamp(1.4rem,2.4vw,2rem)] leading-[1.2];
+  }
+
+  .lede {
+    @apply text-base leading-relaxed text-ink/70 sm:text-lg;
+  }
+
+  .lede-light {
+    @apply text-base leading-relaxed text-cream/80 sm:text-lg;
+  }
+
+  /* 下划线动效链接 */
+  .link-underline {
+    @apply relative inline-block transition-colors duration-300 ease-soft;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute -bottom-0.5 left-0 h-px w-0 bg-current transition-all duration-300 ease-soft;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+
+  /* ---------- 按钮 ---------- */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-transparent px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] transition-all duration-300 ease-soft disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply bg-forest-800 text-cream shadow-soft hover:bg-forest-700 hover:shadow-lift;
+  }
+
+  .btn-gold {
+    @apply bg-gold text-forest-900 hover:bg-goldSoft;
+  }
+
+  .btn-outline {
+    @apply border-forest-900/20 text-forest-900 hover:border-forest-900/50 hover:bg-forest-900/5;
+  }
+
+  .btn-light {
+    @apply border-cream/40 text-cream backdrop-blur-sm hover:border-cream/80 hover:bg-cream/10;
+  }
+
+  .btn-light-solid {
+    @apply bg-cream text-forest-900 hover:bg-white;
+  }
+
+  /* ---------- 卡片 / 表面 ---------- */
+  .surface {
+    @apply rounded-3xl border border-forest-900/10 bg-white shadow-soft;
+  }
+
+  .surface-dark {
+    @apply rounded-3xl border border-cream/10 bg-forest-900 text-cream;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-caramelDark/25 bg-caramel/10 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.24em] text-caramelDark;
+  }
+
+  .badge-light {
+    @apply inline-flex items-center gap-2 rounded-full border border-goldSoft/40 bg-cream/10 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.24em] text-goldSoft backdrop-blur-sm;
+  }
+
+  /* 图片容器：悬停轻微放大 */
+  .media {
+    @apply relative block overflow-hidden;
+  }
+  .media img {
+    @apply transition-transform duration-[900ms] ease-soft;
+  }
+  .media:hover img {
+    @apply scale-[1.04];
+  }
+
+  /* ---------- 表单 ---------- */
+  .field-label {
+    @apply block text-[11px] font-medium uppercase tracking-[0.16em] text-forest-900/65;
+  }
+
+  .field-control {
+    @apply mt-2 w-full rounded-xl border border-forest-900/15 bg-white px-4 py-3 text-sm text-ink transition duration-200 ease-soft placeholder:text-ink/35 focus:border-forest-700 focus:outline-none focus:ring-2 focus:ring-forest-700/15;
+  }
+
+  .field-control-error {
+    @apply border-[#C0574B]/70 focus:border-[#C0574B] focus:ring-[#C0574B]/15;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-xs text-[#A94236];
+  }
+
+  /* ---------- 滚动渐入 ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition:
+      opacity 0.85s cubic-bezier(0.22, 0.61, 0.36, 1),
+      transform 0.85s cubic-bezier(0.22, 0.61, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ---------- 遮罩弹层 ---------- */
+  .overlay {
+    @apply fixed inset-0 z-[70] flex items-center justify-center bg-cocoa/70 p-4 backdrop-blur-sm;
+    animation: fade-in 0.28s cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .overlay-panel {
+    animation: rise-in 0.36s cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  /* ---------- 标题装饰线 ---------- */
+  .rule-gold {
+    @apply h-px w-12 bg-gold;
+  }
+}
+
+@layer utilities {
+  .text-shadow-soft {
+    text-shadow: 0 2px 24px rgba(11, 35, 24, 0.45);
+  }
+
+  .grain {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: subtle-float 6s ease-in-out infinite;
+}
