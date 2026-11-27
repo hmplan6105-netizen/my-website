@@ -66,8 +66,6 @@ export interface ConceptLocation {
   storeType: L
   image: string
   alt: L
-  address: L
-  phone: L
   hours: L
   highlights: L[]
 }

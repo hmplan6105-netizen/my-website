@@ -1,0 +1,18 @@
+﻿              {contactStrip.map((channel) => {
+                const isEmpty = !channel.value
+                return (
+                  <div key={channel.key} className="rounded-2xl border border-forest-900/10 bg-white p-6">
+                    <Icon name={channel.icon} className="h-5 w-5 text-caramelDark" />
+                    <p className="mt-4 text-[11px] uppercase tracking-[0.14em] text-ink/45">{channel.label}</p>
+                    {channel.href ? (
+                      <a href={channel.href} className="link-underline mt-1 block text-sm text-forest-900">
+                        {channel.value}
+                      </a>
+                    ) : (
+                      <p className={`mt-1 text-sm ${isEmpty ? 'italic text-ink/35' : 'text-forest-900'}`}>
+                        {isEmpty ? channel.placeholder : channel.value}
+                      </p>
+                    )}
+                  </div>
+                )
+              })}

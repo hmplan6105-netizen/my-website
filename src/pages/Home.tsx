@@ -1,4 +1,4 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useContent } from '../context/ContentContext'
 import { useLocale } from '../context/LocaleContext'
@@ -377,13 +377,20 @@ export default function Home() {
                 return (
                   <div key={channel.key} className="rounded-2xl border border-forest-900/10 bg-white p-6">
                     <Icon name={channel.icon} className="h-5 w-5 text-caramelDark" />
-                    <p className="mt-4 text-[11px] uppercase tracking-[0.14em] text-ink/45">{channel.label}</p>
+                    <p className="mt-4 text-[11px] uppercase tracking-[0.14em] text-ink/60">{channel.label}</p>
                     {channel.href ? (
-                      <a href={channel.href} className="link-underline mt-1 block text-sm text-forest-900">
+                      <a
+                        href={channel.href}
+                        className="mt-2 block break-all text-base font-medium text-forest-900 underline decoration-forest-900/30 decoration-1 underline-offset-4 transition-colors hover:text-caramelDark hover:decoration-caramelDark"
+                      >
                         {channel.value}
                       </a>
                     ) : (
-                      <p className={`mt-1 text-sm ${isEmpty ? 'italic text-ink/35' : 'text-forest-900'}`}>
+                      <p
+                        className={`mt-2 break-all text-base font-medium ${
+                          isEmpty ? 'italic text-ink/40' : 'text-forest-900'
+                        }`}
+                      >
                         {isEmpty ? channel.placeholder : channel.value}
                       </p>
                     )}

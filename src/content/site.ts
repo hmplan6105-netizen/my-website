@@ -88,13 +88,13 @@ export const siteContent: SiteContent = {
       eyebrow: { en: 'Our Philosophy', zh: '品牌理念' },
       title: {
         en: 'European living, made simple',
-        zh: '把欧洲的生活美学，做成日常',
+        zh: '把欧洲生活美学，做成日常',
       },
       body: {
         en: 'One bakery, three crafts. We bring together fresh baking, specialty coffee and artisan chocolate so that a quiet, comfortable moment is always within reach — in the morning light, between meetings, or on a slow afternoon.',
         zh: '一间烘焙坊，三重手艺。我们把新鲜烘焙、精品咖啡与手工巧克力聚在同一张桌子上，让轻松、温馨、有品质的休闲时光，随时都在伸手可及的地方——清晨的第一缕光，两场会议之间，或是一个悠长的午后。',
       },
-      image: unsplash('1554118811-1e0d58224f24', 1200, 72),
+      image: '/2720.jpeg',
       alt: {
         en: 'Warm and inviting interior of a European style coffee shop',
         zh: '温暖舒适的欧式咖啡馆内景',
@@ -171,7 +171,7 @@ export const siteContent: SiteContent = {
             zh: '手工巧克力、松露巧克力、巧克力棒、热巧克力与精品礼盒。',
           },
           path: '/chocolate',
-          image: unsplash('1511381939415-e44015466834', 900, 70),
+          image: '/3201.jpeg',
           alt: {
             en: 'Pieces of handmade dark chocolate on a dark surface',
             zh: '深色台面上的手工黑巧克力',
@@ -234,25 +234,25 @@ export const siteContent: SiteContent = {
       title: { en: 'Somewhere to slow down', zh: '一个可以慢下来的地方' },
       desc: {
         en: 'Bread in the morning, coffee in the afternoon, chocolate on the way home.',
-        zh: '早上带走一只面包，午后点一杯咖啡，回家路上再捎一块巧克力。',
+        zh: '早上带走一块面包，午后点一杯咖啡，回家路上再捎一块巧克力。',
       },
       images: [
         {
-          image: unsplash('1445116572660-236099ec97a0', 1000, 70),
+         image: '/danmaisu.png',
           alt: {
             en: 'Guests enjoying coffee at a warm bakery cafe table',
             zh: '顾客在温暖的咖啡馆里享用咖啡',
           },
         },
         {
-          image: unsplash('1470337458703-46ad1756a187', 1000, 70),
+          image: '/kabu.png',
           alt: {
             en: 'Coffee shop window with soft daylight',
             zh: '洒满柔和日光的咖啡馆橱窗',
           },
         },
         {
-          image: unsplash('1501339847302-ac426a4a7cbb', 1000, 70),
+         image: '/1201.png',
           alt: {
             en: 'Barista working behind the coffee counter',
             zh: '咖啡师在吧台后专注制作咖啡',
@@ -263,7 +263,7 @@ export const siteContent: SiteContent = {
 
     franchiseTeaser: {
       eyebrow: { en: 'Franchise', zh: '连锁加盟' },
-      title: { en: 'GROW WITH OAK & CRUMB', zh: '与橡木街一起，开启精品生活方式' },
+      title: { en: 'GROW WITH OAK & CRUMB', zh: '与橡木街一起，开启精品生活' },
       desc: {
         en: 'A brand built on three product lines, a standardised operating system and support that continues after opening day.',
         zh: '三条产品线、一套标准化运营体系，以及开业之后仍然持续的支持。',
@@ -300,7 +300,7 @@ export const siteContent: SiteContent = {
           en: 'The idea grew out of long walks, small town bakeries and the way a good cup of coffee can slow an afternoon down. We wanted to build the same feeling into a brand that could be shared with more people — starting with the three simplest things: fresh bread, carefully made coffee and honest chocolate.',
           zh: '这个想法来自乡间的散步、小镇上的面包房，以及一杯好咖啡能让整个下午慢下来的那种感觉。我们想把同样的感受做成一个能被更多人分享的品牌——从最简单的三件事开始：新鲜的面包、认真做的咖啡，和诚实的巧克力。',
         },
-        image: unsplash('1449824913935-59a10b8d2000', 1100, 70),
+      image: '/2718.jpeg',
         alt: {
           en: 'Quiet European street with historic shopfronts',
           zh: '安静整洁的欧洲街道与旧式店面',
@@ -312,7 +312,7 @@ export const siteContent: SiteContent = {
           en: 'OAK stands for the oak: steady, unhurried and built to last. CRUMB stands for the small, everyday detail — the flake of a croissant crust, the last piece of a chocolate bar. Together they describe the brand we want to be: solid in craft, generous in small moments.',
           zh: 'OAK 取意橡木：沉稳、不急躁、经得起时间。CRUMB 指那些细小而日常的存在——可颂外皮掉落的一层酥屑，巧克力棒最后的一小块。两者合在一起，就是我们希望成为的品牌：工艺上扎实，在细小的时刻里慷慨。',
         },
-        image: unsplash('1583337130417-3346a1be7dee', 1100, 70),
+        image: '/LOGO.png',
         alt: {
           en: 'Close up of a freshly scored sourdough loaf',
           zh: '新鲜割纹的手工面包特写',
@@ -464,7 +464,7 @@ export const siteContent: SiteContent = {
 
     coffee: {
       eyebrow: { en: 'The Coffee Bar', zh: '精品咖啡' },
-      title: { en: 'Selected beans, considered recipes', zh: '精选咖啡豆，反复打磨的配方' },
+      title: { en: 'Selected beans, considered recipes', zh: '精选咖啡豆，反复打磨配方' },
       intro: {
         en: 'We keep the coffee list short and the standards high. Beans are selected for balance, recipes are fixed so a cup tastes the same on any day, and every barista is trained before they pull a shot.',
         zh: '我们的咖啡单不长，但标准很高。咖啡豆以平衡感为挑选标准，配方固定下来，让任何一天喝到的味道都一致，每一位咖啡师也都要经过培训才会站上吧台。',
@@ -481,11 +481,6 @@ export const siteContent: SiteContent = {
           desc: { en: 'Fixed ratios, weights and timings.', zh: '固定粉水比、克重与萃取时间。' },
         },
         {
-          icon: 'sparkle',
-          title: { en: 'Professional craft', zh: '专业咖啡制作' },
-          desc: { en: 'Trained baristas on calibrated equipment.', zh: '经过训练的咖啡师与每日校准的设备。' },
-        },
-        {
           icon: 'heart',
           title: { en: 'Delicate latte art', zh: '精致咖啡拉花' },
           desc: { en: 'A neat pattern, poured by hand.', zh: '手工完成、干净利落的拉花。' },
@@ -498,7 +493,7 @@ export const siteContent: SiteContent = {
       ],
       feature: {
         eyebrow: { en: 'House Coffee', zh: '品牌专属咖啡豆' },
-        title: { en: 'Our house blend', zh: '品牌专属咖啡豆与特色咖啡系列' },
+        title: { en: 'Our house blend', zh: '品牌咖啡豆与特色咖啡系列' },
         desc: {
           en: 'Our house blend is built for milk drinks and filter alike: a medium-dark roast with cocoa and roasted nut notes, sweet enough to carry a latte and clean enough to drink alone.',
           zh: '品牌专属拼配兼顾奶咖与黑咖：中深烘焙，带有可可与烤坚果的香气，甜感足以撑起一杯拿铁，干净度也足以单独饮用。',
@@ -564,12 +559,7 @@ export const siteContent: SiteContent = {
           icon: 'box',
           title: { en: 'Gift boxes', zh: '精品礼盒' },
           desc: { en: 'Ready to give, easy to carry.', zh: '拿得出手，也方便携带。' },
-        },
-        {
-          icon: 'heart',
-          title: { en: 'Seasonal and everyday', zh: '节日礼品与日常分享' },
-          desc: { en: 'For festivals, and for a normal Tuesday.', zh: '适合节日，也适合普通的周二。' },
-        },
+        },      
       ],
       feature: {
         eyebrow: { en: 'Chocolate Gifts', zh: '精品巧克力礼盒' },
@@ -578,7 +568,7 @@ export const siteContent: SiteContent = {
           en: 'Chocolate gift boxes are put together by hand: a selection of truffles, bars and handmade pieces arranged in a dark chocolate and gold case, with room for a handwritten card.',
           zh: '巧克力礼盒由手工组合完成：松露、巧克力棒与手工巧克力在深棕与金色的礼盒中依次排列，并留出手写卡片的位置。',
         },
-        image: unsplash('1541783245831-57d6fb0926d3', 1200, 70),
+        image: '/lihe2.png',
         alt: {
           en: 'Chocolate gift box with assorted pieces',
           zh: '装着多种巧克力的精品礼盒',
@@ -651,7 +641,7 @@ export const siteContent: SiteContent = {
         { en: 'Light filling', zh: '轻盈馅料' },
         { en: 'Balanced sweetness', zh: '甜度克制' },
       ],
-      image: unsplash('1550583724-b2692b85b150', 900, 70),
+      image: '/danmaisu.png',
       alt: { en: 'Danish pastries arranged on a display tray', zh: '陈列托盘上摆放整齐的丹麦酥' },
     },
     {
@@ -669,7 +659,7 @@ export const siteContent: SiteContent = {
         { en: 'Gentle glaze', zh: '轻盈糖霜' },
         { en: 'Best warm', zh: '温热时风味最佳' },
       ],
-      image: unsplash('1568254183919-78a4f43a2877', 900, 70),
+      image: '/rouguijuan.png',
       alt: { en: 'Cinnamon rolls with glaze on a plate', zh: '盘中淋有糖霜的肉桂卷' },
     },
     {
@@ -687,7 +677,7 @@ export const siteContent: SiteContent = {
         { en: 'Open crumb', zh: '内部气孔舒展' },
         { en: 'Baked in the morning', zh: '每日上午出炉' },
       ],
-      image: unsplash('1586444248902-2f64eddc13df', 900, 70),
+      image: '/fagun.png',
       alt: { en: 'Fresh baguettes standing in a basket', zh: '藤篮中竖放的新鲜法棍' },
     },
     {
@@ -705,7 +695,7 @@ export const siteContent: SiteContent = {
         { en: 'Slight chew', zh: '带有轻柔嚼劲' },
         { en: 'Good for sandwiches', zh: '适合做三明治' },
       ],
-      image: unsplash('1583337130417-3346a1be7dee', 900, 70),
+      image: '/qiaba.png',
       alt: { en: 'Ciabatta loaves with a flour dusted crust', zh: '表面带粉衣的恰巴塔面包' },
     },
     {
@@ -779,7 +769,7 @@ export const siteContent: SiteContent = {
         { en: 'Optional cocoa dusting', zh: '可选可可粉' },
         { en: 'Best hot', zh: '建议热饮' },
       ],
-      image: unsplash('1516315720917-231ef9acce48', 900, 70),
+      image: '/kabu.png',
       alt: { en: 'Cappuccino with thick foam in a white cup', zh: '白色瓷杯中奶泡厚实的卡布奇诺' },
     },
     {
@@ -797,7 +787,7 @@ export const siteContent: SiteContent = {
         { en: 'Cocoa finish', zh: '可可收尾' },
         { en: 'A dessert in a cup', zh: '像一杯可饮用的甜品' },
       ],
-      image: unsplash('1447933601403-0c6688de566e', 900, 70),
+      image: '/moka.png',
       alt: { en: 'Chocolate mocha coffee in a glass cup', zh: '玻璃杯中的巧克力摩卡咖啡' },
     },
     {
@@ -815,7 +805,7 @@ export const siteContent: SiteContent = {
         { en: 'Smaller serving', zh: '杯量更小' },
         { en: 'Barista favourite', zh: '咖啡师的心头好' },
       ],
-      image: unsplash('1461023058943-07fcbe16d735', 900, 70),
+      image: '/furui.png',
       alt: { en: 'Flat white coffee with a small leaf pattern', zh: '带有小叶片图案的馥芮白' },
     },
 
@@ -835,7 +825,7 @@ export const siteContent: SiteContent = {
         { en: 'Clean snap', zh: '脆响的断面' },
         { en: 'Several cacao levels', zh: '多个可可浓度' },
       ],
-      image: unsplash('1511381939415-e44015466834', 900, 70),
+      image: '/3201.jpeg',
       alt: { en: 'Handmade chocolate pieces on a dark surface', zh: '深色台面上的手工巧克力块' },
     },
     {
@@ -853,7 +843,7 @@ export const siteContent: SiteContent = {
         { en: 'Cocoa dusted', zh: '裹可可粉' },
         { en: 'Best at room temperature', zh: '常温品尝风味最佳' },
       ],
-      image: unsplash('1548907040-4baa42d10919', 900, 70),
+      image: '/songlu.png',
       alt: { en: 'Chocolate truffles dusted with cocoa powder', zh: '裹着可可粉的松露巧克力' },
     },
     {
@@ -871,7 +861,7 @@ export const siteContent: SiteContent = {
         { en: 'Simple wrapping', zh: '简洁包装' },
         { en: 'Good for sharing', zh: '适合分享' },
       ],
-      image: unsplash('1541783245831-57d6fb0926d3', 900, 70),
+      image: '/111.png',
       alt: { en: 'Chocolate bar broken into squares', zh: '掰成小块的巧克力棒' },
     },
     {
@@ -889,7 +879,7 @@ export const siteContent: SiteContent = {
         { en: 'Not overly sweet', zh: '甜度克制' },
         { en: 'Warm and comforting', zh: '温暖治愈' },
       ],
-      image: unsplash('1602351447937-745cb720612f', 900, 70),
+     image: '/reqiao.png',
       alt: { en: 'Cup of thick hot chocolate with cocoa dusting', zh: '撒有可可粉的一杯浓稠热巧克力' },
     },
     {
@@ -907,7 +897,7 @@ export const siteContent: SiteContent = {
         { en: 'Handwritten card option', zh: '可选手写卡片' },
         { en: 'For festivals and everydays', zh: '节日与日常都合适' },
       ],
-      image: unsplash('1606311603419-bf10a3af0a56', 900, 70),
+      image: '/lihe.png',
       alt: { en: 'Open chocolate gift box with assorted chocolates', zh: '摆满多种巧克力的打开礼盒' },
     },
   ],
@@ -920,11 +910,11 @@ export const siteContent: SiteContent = {
     title: { en: 'Our concept stores', zh: '品牌概念门店展示' },
     intro: {
       en: 'The spaces below illustrate how an OAK & CRUMB store is meant to feel: a bakery counter at the front, a coffee bar you can watch, and a chocolate room you will want to linger in.',
-      zh: '以下空间呈现的是 OAK & CRUMB 橡木街希望带给人的感受：前方是烘焙柜台，中间是能看见咖啡师操作的吧台，旁边则是一个让人愿意多停留一会的巧克力区。',
+      zh: '以下呈现的是 OAK & CRUMB 橡木街希望带给人的感受：前方是烘焙柜台，中间是能看见咖啡师操作的吧台，旁边则是一个让人愿意多停留一会的巧克力区。',
     },
     disclaimer: {
       en: 'All stores shown are brand concept visuals for presentation purposes and are not operational addresses. Please contact us for confirmed locations.',
-      zh: '以下内容均为品牌概念展示，用于呈现门店形象，并非实际营业门店或真实地址。具体门店信息请与我们直接联系确认。',
+      zh: '品牌概念展示用于呈现门店形象，具体门店信息请与我们直接联系确认。',
     },
     conceptBadge: { en: 'Concept Store', zh: '品牌概念店' },
     scenes: [
@@ -933,19 +923,19 @@ export const siteContent: SiteContent = {
         alt: { en: 'Store front with large windows and warm lighting', zh: '拥有大面积玻璃与暖光照明概念门店外观' },
       },
       {
-        image: unsplash('1521017432531-fbd92d768814', 900, 70),
+       image: '/2720.jpeg',
         alt: { en: 'Interior seating area of a bakery cafe', zh: '烘焙咖啡馆的室内座位区' },
       },
       {
-        image: unsplash('1550583724-b2692b85b150', 900, 70),
+       image: '/2718.jpeg',
         alt: { en: 'Product display counter with pastries', zh: '摆放烘焙产品的陈列柜台' },
       },
       {
-        image: unsplash('1447933601403-0c6688de566e', 900, 70),
+       image: '/3204.jpeg',
         alt: { en: 'Coffee preparation area with espresso machine', zh: '配备咖啡机的咖啡制作区域' },
       },
       {
-        image: unsplash('1445116572660-236099ec97a0', 900, 70),
+       image: '/2719.jpeg',
         alt: { en: 'Guests relaxing with coffee and pastries', zh: '顾客一边喝咖啡一边享用烘焙食品' },
       },
       {
@@ -960,9 +950,7 @@ export const siteContent: SiteContent = {
         city: { en: 'Concept · City Centre', zh: '概念展示 · 城市核心区' },
         storeType: { en: 'Standard bakery and coffee store', zh: '标准咖啡烘焙店' },
         image: unsplash('1554118811-1e0d58224f24', 1000, 70),
-        alt: { en: 'Spacious bakery cafe interior with seating', zh: '空间开阔、设有座位的烘焙咖啡馆内景' },
-        address: { en: 'To be announced', zh: '待公布' },
-        phone: { en: 'To be announced', zh: '待公布' },
+        alt: { en: 'Spacious bakery cafe interior with seating', zh: '空间开阔、设有座位的烘焙咖啡馆内景' },              
         hours: { en: '08:00 – 21:00 (example)', zh: '08:00 – 21:00（示例）' },
         highlights: [
           { en: 'Open baking counter', zh: '开放式烘焙柜台' },
@@ -977,9 +965,7 @@ export const siteContent: SiteContent = {
         storeType: { en: 'Boutique community store', zh: '精品社区店' },
         image: unsplash('1525610553991-2bede1a236e2', 1000, 70),
         alt: { en: 'Small cosy cafe with wooden interior', zh: '木质内饰、紧凑温馨的小型咖啡馆' },
-        address: { en: 'To be announced', zh: '待公布' },
-        phone: { en: 'To be announced', zh: '待公布' },
-        hours: { en: '07:30 – 20:00 (example)', zh: '07:30 – 20:00（示例）' },
+        hours: { en: '07:30 – 20:00 ', zh: '07:30 – 20:00' },
         highlights: [
           { en: 'Compact layout', zh: '紧凑布局' },
           { en: 'Take away focus', zh: '以外带为主' },
@@ -992,10 +978,8 @@ export const siteContent: SiteContent = {
         city: { en: 'Concept · Shopping District', zh: '概念展示 · 商业中心' },
         storeType: { en: 'Shopping centre store', zh: '商业中心店' },
         image: unsplash('1559925393-8be0ec4767c8', 1000, 70),
-        alt: { en: 'Modern cafe seating in a bright commercial space', zh: '明亮商业空间中现代风格的咖啡馆座位区' },
-        address: { en: 'To be announced', zh: '待公布' },
-        phone: { en: 'To be announced', zh: '待公布' },
-        hours: { en: '10:00 – 22:00 (example)', zh: '10:00 – 22:00（示例）' },
+        alt: { en: 'Modern cafe seating in a bright commercial space', zh: '明亮商业空间中现代风格的咖啡馆座位区' },    
+        hours: { en: '10:00 – 22:00 ', zh: '10:00 – 22:00' },
         highlights: [
           { en: 'High footfall format', zh: '适配高客流场景' },
           { en: 'Gift box counter', zh: '礼盒专柜' },
@@ -1007,11 +991,9 @@ export const siteContent: SiteContent = {
         name: { en: 'Coffee & Chocolate Corner', zh: '咖啡与巧克力角' },
         city: { en: 'Concept · Culture Street', zh: '概念展示 · 文化街区' },
         storeType: { en: 'Flexible cooperation format', zh: '其他适合的合作形式' },
-        image: unsplash('1470337458703-46ad1756a187', 1000, 70),
+        image: '/2725.jpeg',
         alt: { en: 'Cafe corner with window bar seating', zh: '设有靠窗吧台座位的咖啡馆一角' },
-        address: { en: 'To be announced', zh: '待公布' },
-        phone: { en: 'To be announced', zh: '待公布' },
-        hours: { en: '09:00 – 21:30 (example)', zh: '09:00 – 21:30（示例）' },
+        hours: { en: '09:00 – 21:30 ', zh: '09:00 – 21:30' },
         highlights: [
           { en: 'Coffee and chocolate only', zh: '专注咖啡与巧克力' },
           { en: 'Small footprint', zh: '面积需求小' },
@@ -1198,7 +1180,7 @@ export const siteContent: SiteContent = {
           en: 'Coffee and chocolate corners, shared spaces and other formats — tell us your idea.',
           zh: '咖啡与巧克力角、共享空间等灵活形式，欢迎说明你的想法。',
         },
-        image: unsplash('1470337458703-46ad1756a187', 900, 70),
+       image: '/2725.jpeg',
         alt: { en: 'Small coffee corner with window seating', zh: '带靠窗座位的小型咖啡角' },
       },
     ],

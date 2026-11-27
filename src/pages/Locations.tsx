@@ -147,21 +147,7 @@ export default function Locations() {
 
                     <div className="mt-6 hairline" />
 
-                    <dl className="mt-5 space-y-3 text-sm">
-                      <div className="flex items-start gap-3">
-                        <Icon name="map" className="mt-0.5 h-4 w-4 shrink-0 text-ink/45" />
-                        <span>
-                          <dt className="text-[11px] uppercase tracking-[0.14em] text-ink/40">Address</dt>
-                          <dd className="text-ink/75">{t(concept.address)}</dd>
-                        </span>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Icon name="phone" className="mt-0.5 h-4 w-4 shrink-0 text-ink/45" />
-                        <span>
-                          <dt className="text-[11px] uppercase tracking-[0.14em] text-ink/40">Phone</dt>
-                          <dd className="text-ink/75">{t(concept.phone)}</dd>
-                        </span>
-                      </div>
+                    <dl className="mt-5 space-y-3 text-sm">                      
                       <div className="flex items-start gap-3">
                         <Icon name="clock" className="mt-0.5 h-4 w-4 shrink-0 text-ink/45" />
                         <span>
