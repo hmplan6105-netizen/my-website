@@ -1,4 +1,4 @@
-import { useContent } from '../context/ContentContext'
+﻿import { useContent } from '../context/ContentContext'
 import { useLocale } from '../context/LocaleContext'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
@@ -183,7 +183,7 @@ export default function Locations() {
                 <p className="mt-2 text-sm leading-relaxed text-ink/70">{t(locations.disclaimer)}</p>
               </div>
               <div className="flex flex-wrap gap-3">
-                <ExternalButton href={`mailto:${content.contact.channels[0]?.value ?? ''}`} variant="outline">
+                <ExternalButton href={`mailto:${content.contact.channels.email ?? ''}`} variant="outline">
                   {t(content.contact.eyebrow)}
                 </ExternalButton>
                 <LinkButton to="/franchise" variant="primary">
